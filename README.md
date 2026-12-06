@@ -20,6 +20,10 @@ pip install -r requirements.txt
 
 Set the required API keys as environment variables (`ANTHROPIC_API_KEY`, `GOOGLE_API_KEY`, and the Pinecone credentials), then start the Flask app. Keys are read from the environment only — none are committed to this repo.
 
+## Limitations
+
+Demo project. No automated tests yet, and it has not been evaluated for accuracy.
+
 ## Status
 
 Demo project. The hosted deployment is configured via `render.yaml`.
